@@ -1,0 +1,98 @@
+#mask-selection-area-text {
+  background-color: black;
+  color: purple;
+  -webkit-text-stroke: 0.5px black;
+  margin: 0;
+  text-align: center;
+}
+
+#mask-selection-area-text h1 {
+  margin: 0;
+}
+
+#mask-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: left;
+  gap: 20px;
+}
+button {
+  color: white;
+  height: 220px;
+  width: 170px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  outline: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+button img {
+  height: 120px;
+  width: 120px;
+  object-fit: contain;
+}
+
+img {
+  height: 150px;
+  width: auto;
+}
+
+#overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  background-color: rgba(0, 0, 0, 0.75);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+#overlay-content {
+  width: 500px;
+  max-width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+
+  background-color: black;
+  color: white;
+  -webkit-text-stroke: 0;
+
+  padding: 30px;
+  border-radius: 12px;
+  border: 3px solid black;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+#overlay-content img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+}
+
+#overlay-content h2,
+#overlay-content p {
+  margin: 0;
+}
+
+#overlay-content button {
+  width: auto;
+  height: auto;
+  padding: 10px 20px;
+  border: 2px solid white;
+}

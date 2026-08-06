@@ -1,0 +1,25 @@
+#header-section {
+  display: flex;
+  align-items: center;
+  background-color: black;
+  background-size: cover;
+  color: purple;
+  -webkit-text-stroke: 0.5px black;
+  gap: 20px;
+}
+
+#header-section img {
+  width: 100px;
+  height: auto;
+  margin-left: 20px;
+  margin-top: 20px;
+}
+
+.header-text {
+  text-align: left;
+}
+
+#header-section h1,
+#header-section h2 {
+  margin: 0;
+}
