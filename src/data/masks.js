@@ -43,7 +43,7 @@ const masks = [
   {
     name: "Zora Mask",
     image: zoramask,
-    location: "Great Bay Coast",
+    location: "Location: Great Bay Coast",
     canObtain: "Can be obtained: After obtaining Epona",
     guide:
       "To get the Zora Mask, Link must play the Song of Healing to heal the spirit of Mikau, the Indigo-Go's guitarist. Wear it to assume Zora Link form. This allows Link to pretend to be Mikau to other Zora, swim quickly, fight underwater, and use the boomerang-like fins for combat.",
@@ -51,7 +51,7 @@ const masks = [
   {
     name: "Fierce Deity's Mask",
     image: deitysmask,
-    location: "Moon",
+    location: "Location: Moon",
     canObtain:
       "Can be obtained: After obtaining all 20 normal masks, completing trials Inside the Moon.",
     guide:
@@ -60,7 +60,7 @@ const masks = [
   {
     name: "Great Fairy's Mask",
     image: fairymask,
-    location: "Clock Town",
+    location: "Location: Clock Town",
     canObtain: "Can be obtained: After obtaining the Ocarina of Time",
     guide:
       "The Great Fairy's Mask is required to collect all the Stray Fairies in the various Temples. This mask will float and shimmer when there is a Stray Fairy in the room, and make those Stray Fairies fly towards Link unless they are trapped. To get it, grab the Stray Fairy at either the Laundry Pool (day) or East Clock Town (night) and bring it to the Great Fairy Fountain in North Clock Town in Link's normal, Hylian, form.",
@@ -68,7 +68,7 @@ const masks = [
   {
     name: "Bunny Hood",
     image: bunnymask,
-    location: "Cucco Shack",
+    location: "Location: Cucco Shack",
     canObtain: "Can be obtained: After obtaining the Bremen Mask",
     guide:
       "Wearing the Bunny Hood allows Link to run twice as fast, thus, jump twice as far! Also, wear this while playing the Postman's timing game to see the timer for the full 10 seconds, making it easier to earn a Piece of Heart. To get it, go to the Cucco Shack at the back of Romani Ranch and use the Bremen Mask to parade the ten baby chicks around. After all of them fall into line, they will one by one grow up to full blown Cuccos. Once they are all finished, Grog will reward Link with the Bunny Hood. *By default, Romani Ranch becomes accessible only on the Final Day. However, with a Powder Keg, Goron Link can blast away the rock that is blocking the pathway, allowing entry on the First or Second Day.",
@@ -76,7 +76,7 @@ const masks = [
   {
     name: "Keaton Mask",
     image: keatonmask,
-    location: "Back Room",
+    location: "Location: Back Room",
     canObtain: "Can be obtained: After obtaining Kafei's Mask",
     guide:
       "Wearing the Keaton Mask allows Link to summon a Keaton by attacking one of the circles of bushes that come to life when bothered. They are located in North Clock Town, Milk Road, and Mountain Village (in spring). The easiest of which is in North Clock Town. After they disappear, the Keaton will appear and ask his Keaton Quiz - five questions which, if answered correctly, can earn Link a Piece of Heart. It is obtained during the Anju & Kafei quest, between noon and 6pm on the Final Day, from the Man from Curiosity Shop after first performing many of the prior required events.",
@@ -84,7 +84,7 @@ const masks = [
   {
     name: "Garo's Mask",
     image: garomask,
-    location: "Gorman Track",
+    location: "Location: Gorman Track",
     canObtain: "Can be obtained: After learning Epona's Song",
     guide:
       "The Garo's Mask is required to enter Ikana Canyon. When wearing the mask at the base of the cliff wall, the mysterious figure atop the cliff summons a dead tree Link can hookshot to. In certain areas around Ikana, it will also cause Garos to appear. Defeat them in duels to get hints. It also causes ReDeads to dance on the spot and become non-hostile. To get it, play Epona's Song and ride Epona to the Gorman Track. Speak with the Gorman Brothers there, and they challenge Link to a race. Beat the two brothers and they will reluctantly give him a Garo's Mask. They also wear Garo's Masks as disguises when attacking Cremia's milk delivery.",
@@ -92,7 +92,7 @@ const masks = [
   {
     name: "Romani's Mask",
     image: romanimask,
-    location: "Romani Ranch",
+    location: "Location: Romani Ranch",
     canObtain:
       "Can be obtained: After acquiring Powder Keg from Goron Village and completing Protect Romani's Cows!.",
     guide:
@@ -101,7 +101,7 @@ const masks = [
   {
     name: "Circus/Troupe Leader's Mask",
     image: circusmask,
-    location: "Milk Bar",
+    location: "Location: Milk Bar",
     canObtain:
       "Can be obtained: After obtaining the Zora Mask and Romani's Mask",
     guide:
@@ -110,7 +110,7 @@ const masks = [
   {
     name: "Kafei's Mask",
     image: kafeimask,
-    location: "Mayor's Residence",
+    location: "Location: Mayor's Residence",
     canObtain: "Can be obtained: After obtaining the ocarina of time",
     guide:
       "Wear this mask to ask people about Kafei as part of the Anju & Kafei Quest. To get it, go to the Mayor's Residence on the First or Second Day between 12pm and 8pm, and enter the room on the right. Talk to Madame Aroma and accept her request to find Kafei, her missing son.",
@@ -118,7 +118,7 @@ const masks = [
   {
     name: "Couple's Mask",
     image: couplemask,
-    location: "Stock Pot Inn",
+    location: "Location: Stock Pot Inn",
     canObtain: "Can be obtained: After acquiring the Hooksot and Garo's Mask",
     guide:
       "Seeing the Couple's Mask causes Mayor Dotour to bring 'The Never-Ending Meeting' in his office to an end after realising the futility of it. Talking to the relieved Dotour afterward will earn Link a Piece of Heart. To get it, Link must complete the entire Anju & Kafei Quest. After giving Anju the Pendant of Memories to make her wait in Clock Town for Kafei, and helping Kafei himself to retrieve the Sun's Mask from Sakon's Hideout, the two will reunite in the Stock Pot Inn with only one and a half hours remaining on the Final Day. They will give their vows to each other, and the Sun and Moon's Masks merge into the Couple's Mask, which they give to Link and Tatl as their witnesses.",
@@ -126,7 +126,7 @@ const masks = [
   {
     name: "Mask of Truth",
     image: truthmask,
-    location: "Swamp Spider House",
+    location: "Location: Swamp Spider House",
     canObtain: "Can be obtained: After learning the sonata of awakening",
     guide:
       "Wearing the Mask of Truth allows Link to read the minds of small animals (by picking them up). This can be taken advantage of at the Doggy Racetrack, as it tells Link the feelings of the race dogs, increasing his chances winning his bet. It also gives him the wherewithal to understand Gossip Stones. To get this mask, Link must kill all 30 Gold Skulltula infesting the Spider House in the Southern Swamp. To complete this, Link must have two Magic Beans, at least one Bottle and the Sonata of Awakening. Doing so will free the man in the house from his curse, and he will give Link the Mask of Truth in thanks.",
@@ -134,7 +134,7 @@ const masks = [
   {
     name: "Kamaro's Mask",
     image: kamaromask,
-    location: "Termina Field",
+    location: "Location: Termina Field",
     canObtain: "Can be obtained: After obtaining the ocarina of time",
     guide:
       "Wearing Kamaro's Mask allows Link to perform Kamaro's dance. If he goes to West Clock Town during the First or Second Night, he'll find the Rosa Sisters practicing. Using Kamaro's Mask to teach them his dance will earn him a Piece of Heart. To get it, wait until around midnight, then exit Clock Town to the north and walk towards the northwest portion of Termina Field, where there are a series of mushroom-shaped rocks. One of the large ones has the ghost of Kamaro dancing on top of it. Jump over to him and play the Song of Healing to get the mask.",
@@ -142,7 +142,7 @@ const masks = [
   {
     name: "Gibdo Mask",
     image: gibdomask,
-    location: "Music box House",
+    location: "Location: Music box House",
     canObtain: "Can be obtained: After learning the song of Storms",
     guide:
       "The Gibdo Mask renders Gibdos non-hostile and communicative. This is required to navigate Beneath the Well, where Link must give each Gibdo a certain type of item to proceed through the door they guard. To get it, Link must play the Song of Storms in the Spring Water Cave, exorcising Sharp and causing the river to flow past the Music Box House, starting the music playing and driving the Gibdos away. Pamela lives inside the house and will come outside if a noise is triggered. Stand on the side of the house and use a Bomb or the Blast Mask to create a noise. Run around to the front door and enter before Pamela can make it back. Run downstairs and Pamela's Father, partially transformed into a Gibdo, will pop out of the wardrobe. Play the Song of Healing to return him to normal and receive the Gibdo Mask.",
@@ -150,7 +150,7 @@ const masks = [
   {
     name: "Don Gero's Mask",
     image: geromask,
-    location: "Mountain Village",
+    location: "Location: Mountain Village",
     canObtain:
       "Can be obtained: After learning the Goron Lullaby and putting the Goron Elder's son to sleep",
     guide:
@@ -159,7 +159,7 @@ const masks = [
   {
     name: "Captain's Hat",
     image: captainmask,
-    location: "Ikana Graveyard",
+    location: "Location: Ikana Graveyard",
     canObtain:
       "Can be obtained: After learning Epona's Song and obtaining the Garo's Mask",
     guide:
@@ -168,7 +168,7 @@ const masks = [
   {
     name: "Stone Mask",
     image: stonemask,
-    location: "Road to Ikana (N64), Pirate's Fortress (3DS)",
+    location: "Location: Road to Ikana (N64), Pirate's Fortress (3DS)",
     canObtain:
       "Can be obtained: After learning the Epona's song (N64 version) / After obtaining the Zora Mask (3DS version)",
     guide:
@@ -177,7 +177,7 @@ const masks = [
   {
     name: "Bremen Mask",
     image: bremenmask,
-    location: "Laundry Pool",
+    location: "Location: Laundry Pool",
     canObtain:
       "Can be obtained: First or Second night, after obtaining the ocarina of time",
     guide:
@@ -186,7 +186,7 @@ const masks = [
   {
     name: "Blast Mask",
     image: blastmask,
-    location: "North Termina Field",
+    location: "Location: North Termina Field",
     canObtain: "Can be obtained: After obtaining the Ocarina of Time",
     guide:
       "Wearing Kamaro's Mask allows Link to perform Kamaro's dance. If he goes to West Clock Town during the First or Second Night, he'll find the Rosa Sisters practicing. Using Kamaro's Mask to teach them his dance will earn him a Piece of Heart. To get it, wait until around midnight, then exit Clock Town to the north and walk towards the northwest portion of Termina Field, where there are a series of mushroom-shaped rocks. One of the large ones has the ghost of Kamaro dancing on top of it. Jump over to him and play the Song of Healing to get the mask.",
@@ -194,7 +194,7 @@ const masks = [
   {
     name: "Mask of Scents",
     image: scentsmask,
-    location: "Deku Shrine",
+    location: "Location: Deku Shrine",
     canObtain:
       "Can be obtained: After defeating Odolwa from the Woodfall Temple and rescuing the Deku Princess",
     guide:
@@ -203,7 +203,7 @@ const masks = [
   {
     name: "All-Night Mask",
     image: nightmask,
-    location: "Curiosity Shop",
+    location: "Location: Curiosity Shop",
     canObtain: "Can be obtained: After obtaining the Giant Wallet",
     guide:
       "The All-Night Mask has only one use: to listen to Anju's Grandmother's stories, which normally make Link fall asleep: Listen to the first story (Carnival of Time) and choose all the top answers to receive a Piece of Heart. Listen to the second story (Four Giants) and choose 'I dunno' to receive another Piece of Heart. To obtain the All-Night Mask, Link must have prevented Sakon the thief from stealing the Bomb Bag from the old lady during the cycle. With this done, the Man from Curiosity Shop will sell this mask on the Final Night from 10pm for 500 Rupees.",
@@ -211,7 +211,7 @@ const masks = [
   {
     name: "Postman's Hat",
     image: postmanmask,
-    location: "West Clock Town",
+    location: "Location: West Clock Town",
     canObtain: "Can be obtained: After obtaining the Special Delivery to Mama",
     guide:
       "Wearing the Postman's Hat allows Link to get Rupees out of the postboxes around Clock Town. The first time the postbox in East Clock Town near the exit is checked, Link will receive a Piece of Heart. It can be obtained during the Anju & Kafei quest, after 6pm on the Final Day. After acquiring the Special Delivery to Mama from prior events, head to the Post Office. Give the Postman the Special Delivery to Mama, which will break him out of his panic, and cause him to express deliver it Madame Aroma at the Milk Bar. After coming out of the Milk Bar, he will stop, right near the exit of East Clock Town. Speak with him, where he'll explain that Madame Aroma has given him permission to flee, and he'll give Link the Postman's Hat before leaving town.",
@@ -219,7 +219,7 @@ const masks = [
   {
     name: "Giant's Mask",
     image: giantmask,
-    location: "Stone Tower Temple",
+    location: "Location: Stone Tower Temple",
     canObtain: "Can be obtained: Only in the Stone Tower Temple",
     guide:
       "The Giant's Mask turns Link into a giant version of himself. It can only be used to battle Twinmold, the boss of Stone Tower Temple, and costs magic to use. In the Nintendo 64 version, it is obtained after defeating an Eyegore in a room just before the dungeon boss. In the Nintendo 3DS version, it is acquired midway through the boss battle with Twinmold, after defeating the first of the two bosses.",
